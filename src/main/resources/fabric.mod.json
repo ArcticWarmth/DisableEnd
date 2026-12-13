@@ -12,7 +12,7 @@
     "ArcticWarmth"
   ],
   "contact": {
-    "repo": "https://github.com/ArcticWarmth/NoEnd"
+    "repo": "https://github.com/ArcticWarmth/DisableEnd"
   },
   "mixins": [
     "noend.mixins.json"
