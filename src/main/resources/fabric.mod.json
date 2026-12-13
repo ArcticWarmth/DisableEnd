@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "noend",
+  "id": "dimension-disable",
   "version": "${version}",
   "name": "Disable End",
   "description": "Send players to their spawnpoint when attempting to enter the End.",
@@ -15,16 +15,19 @@
     "repo": "https://github.com/ArcticWarmth/DisableEnd"
   },
   "mixins": [
-    "noend.mixins.json"
+    "DimensionDisable.mixins.json"
   ],
   "license": "MIT",
-  "environment": "server",
+  "environment": "*",
   "entrypoints": {
     "main": [
-      "net.arcticwarmth.noend.noend.DisableEnd"
+      "net.arcticwarmth.DimensionDisable.DisableEnd"
     ],
     "server": [
-      "net.arcticwarmth.noend.noend.server.DisableEndServer"
+      "net.arcticwarmth.DimensionDisable.server.DisableEndServer"
+    ],
+    "client": [
+      "net.arcticwarmth.DimensionDisable.client.ClientWarning"
     ]
   },
   "depends": {

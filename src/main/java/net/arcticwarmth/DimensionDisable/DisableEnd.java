@@ -22,14 +22,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 */
 
-package net.arcticwarmth.noend.noend;
+package net.arcticwarmth.DimensionDisable;
 
 import net.fabricmc.api.ModInitializer;
 
 
 public class DisableEnd implements ModInitializer {
 
-
+    public static final String MOD_ID = "dimension-disable";
     /**
      * Runs the mod initializer.
      */

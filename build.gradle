@@ -22,7 +22,7 @@ loom {
     splitEnvironmentSourceSets()
 
     mods {
-        "noend" {
+        "DimensionDisable" {
             sourceSet sourceSets.main
             sourceSet sourceSets.client
         }
