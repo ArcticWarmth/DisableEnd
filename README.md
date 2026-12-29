@@ -1,6 +1,8 @@
 # DisableEnd
 
-A simple quick-toggleable fabric mod to disable the end. To toggle the end run `/gamerule noend:disable_end true`
+A simple quick-toggleable fabric mod to disable the end. To toggle the end run `/gamerule noend:disable_end true`.
+Versions 0.6 & 0.7 β and use `/gamerule dimensiondisable:disable_end true`
+Versions 0.8 β
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://choosealicense.com/licenses/mit/)
 [![ModLoader](https://img.shields.io/badge/Modloader%20-Fabric-%23dbd0b4?style=for-the-badge)](https://opensource.org/licenses/)
@@ -44,6 +46,7 @@ Unless shown otherwise, only the two latest minecraft versions will be supported
     <th>0.5 β</th>
     <th>0.6 β</th>
     <th>0.7 β</th>
+    <th>0.8 β</th>
   </tr>
   <tr>
     <th>1.21</th>
@@ -58,21 +61,21 @@ Unless shown otherwise, only the two latest minecraft versions will be supported
     <th>1.21.8</th>
     <td>❌</td>
     <td>❌</td>
-    <td>⚠️</td>
+    <td>❌</td>
   </tr>
   <tr>
     <th>1.21.9</th>
     <td>❌</td>
     <td>❌</td>
-    <td>⚠️</td>
+    <td>❌</td>
   </tr>
   <tr>
     <th>1.21.10</th>
     <td>❌</td>
     <td>❌</td>
     <td>❌</td>
-    <td>✅</td>
-    <td>✅</td>
+    <td>❌</td>
+    <td>❌</td>
   </tr>
   <tr>
     <th>1.21.11</th>
@@ -80,7 +83,7 @@ Unless shown otherwise, only the two latest minecraft versions will be supported
     <td>❌</td>
     <td>❌</td>
     <td>❌</td>
-    <td>✅</td>
+    <td>❌</td>
   </tr>
   <tr>
     <th>26.1.x</th>
@@ -88,6 +91,34 @@ Unless shown otherwise, only the two latest minecraft versions will be supported
     <td>❌</td>
     <td>❌</td>
     <td>❌</td>
+    <td>⚠️</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <th>26.2.x</th>
+    <td>❌</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>⚠️</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <th>26.3.x</th>
+    <td>❌</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <th>26.4.x</th>
+    <td>❌</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>✅</td>
     <td>✅</td>
   </tr>
 </table>
