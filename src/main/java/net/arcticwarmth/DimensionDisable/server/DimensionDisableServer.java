@@ -3,17 +3,10 @@ package net.arcticwarmth.DimensionDisable.server;
 import net.fabricmc.api.DedicatedServerModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.gamerule.v1.GameRuleBuilder;
-import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
-import net.minecraft.server.commands.GameRuleCommand;
 import net.minecraft.world.level.gamerules.GameRule;
 import net.minecraft.world.level.gamerules.GameRuleCategory;
-import net.minecraft.world.level.gamerules.GameRuleType;
 import org.slf4j.LoggerFactory;
-
-import java.util.Optional;
 
 import static net.arcticwarmth.DimensionDisable.DimensionDisable.MOD_ID;
 

@@ -17,7 +17,7 @@ import static net.arcticwarmth.DimensionDisable.server.DimensionDisableServer.*;
 public class LegacyGameruleWarning {
     @Inject(method = "setRule", at = @At("RETURN"))
     private static <T> void setRule(CommandContext<CommandSourceStack> context, GameRule<T> gameRule, CallbackInfoReturnable<Integer> cir) {
-        CommandSourceStack cssource = (CommandSourceStack)context.getSource();
+        CommandSourceStack cssource = context.getSource();
         if (gameRule == DISABLE_END_LEGACY || gameRule == DISABLE_NETHER_LEGACY) {
             cssource.sendSystemMessage(Component.literal("WARNING: The gamerule you have just modified is being replaced by dimension-disable:disable_end or dimension-disable:disable_nether in a future release. Please use the new gamerule to keep your preferences into the future").withStyle(ChatFormatting.YELLOW).withStyle(ChatFormatting.ITALIC));
 
