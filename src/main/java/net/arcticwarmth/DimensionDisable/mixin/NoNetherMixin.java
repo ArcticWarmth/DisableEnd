@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import static net.arcticwarmth.DimensionDisable.server.DimensionDisableServer.DISABLE_NETHER;
+import static net.arcticwarmth.DimensionDisable.server.DimensionDisableServer.*;
 
 @Mixin(NetherPortalBlock.class)
 public class NoNetherMixin {
@@ -21,7 +21,7 @@ public class NoNetherMixin {
     private void injectOnEntityCollision(BlockState state, Level world, BlockPos pos, Entity entity, InsideBlockEffectApplier handler, boolean bl, CallbackInfo ci) {
         MinecraftServer s = world.getServer();
         if (s != null
-                && s.overworld().getGameRules().get(DISABLE_NETHER).equals(true)
+                && (s.overworld().getGameRules().get(DISABLE_NETHER).equals(true) || s.overworld().getGameRules().get(DISABLE_NETHER_LEGACY).equals(true))
                 && world instanceof ServerLevel
                 && entity.level().dimension() != Level.NETHER) {
             ci.cancel();

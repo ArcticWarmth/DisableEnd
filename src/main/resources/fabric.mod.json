@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "dimension-disable",
   "version": "${version}",
-  "name": "Disable End",
-  "description": "Send players to their spawnpoint when attempting to enter the End.",
+  "name": "Dimension Disable",
+  "description": "Disable interactions with portals, toggle with a game rule",
   "contributors": [
     "DexrnZacAttack",
     "Tert0"
@@ -34,5 +34,8 @@
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
     "minecraft": ">=26.1"
+  },
+  "breaks": {
+    "noend": "*"
   }
 }

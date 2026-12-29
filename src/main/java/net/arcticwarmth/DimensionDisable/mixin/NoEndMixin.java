@@ -14,6 +14,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import static net.arcticwarmth.DimensionDisable.server.DimensionDisableServer.DISABLE_END;
+import static net.arcticwarmth.DimensionDisable.server.DimensionDisableServer.DISABLE_END_LEGACY;
 
 @Mixin(EndPortalBlock.class)
 public class NoEndMixin {
@@ -21,7 +22,7 @@ public class NoEndMixin {
     private void injectOnEntityCollision(BlockState state, Level world, BlockPos pos, Entity entity, InsideBlockEffectApplier handler, boolean bl, CallbackInfo ci) {
         MinecraftServer s = world.getServer();
         if (s != null
-            && s.overworld().getGameRules().get(DISABLE_END).equals(true)
+            && (s.overworld().getGameRules().get(DISABLE_END).equals(true) || s.overworld().getGameRules().get(DISABLE_END_LEGACY).equals(true))
             && world instanceof ServerLevel
             && entity.level().dimension() != Level.END) {
             ci.cancel();
