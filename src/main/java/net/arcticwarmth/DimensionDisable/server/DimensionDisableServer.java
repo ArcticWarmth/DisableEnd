@@ -6,9 +6,9 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.gamerules.GameRule;
 import net.minecraft.world.level.gamerules.GameRuleCategory;
 
-import static net.arcticwarmth.DimensionDisable.DisableEnd.MOD_ID;
+import static net.arcticwarmth.DimensionDisable.DimensionDisable.MOD_ID;
 
-public class DisableEndServer  implements DedicatedServerModInitializer {
+public class DimensionDisableServer implements DedicatedServerModInitializer {
     /**
      * Runs the mod initializer on the dedicated server environment.
      */

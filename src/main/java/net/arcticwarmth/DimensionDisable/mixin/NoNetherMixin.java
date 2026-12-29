@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import static net.arcticwarmth.DimensionDisable.server.DisableEndServer.DISABLE_NETHER;
+import static net.arcticwarmth.DimensionDisable.server.DimensionDisableServer.DISABLE_NETHER;
 
 @Mixin(NetherPortalBlock.class)
 public class NoNetherMixin {

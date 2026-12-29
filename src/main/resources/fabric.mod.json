@@ -21,10 +21,10 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "net.arcticwarmth.DimensionDisable.DisableEnd"
+      "net.arcticwarmth.DimensionDisable.DimensionDisable"
     ],
     "server": [
-      "net.arcticwarmth.DimensionDisable.server.DisableEndServer"
+      "net.arcticwarmth.DimensionDisable.server.DimensionDisableServer"
     ],
     "client": [
       "net.arcticwarmth.DimensionDisable.client.ClientWarning"

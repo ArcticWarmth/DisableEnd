@@ -3,7 +3,7 @@ package net.arcticwarmth.DimensionDisable.client;
 import net.fabricmc.api.ClientModInitializer;
 import org.slf4j.LoggerFactory;
 
-import static net.arcticwarmth.DimensionDisable.DisableEnd.MOD_ID;
+import static net.arcticwarmth.DimensionDisable.DimensionDisable.MOD_ID;
 
 public class ClientWarning implements ClientModInitializer {
     @Override
