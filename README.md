@@ -1,7 +1,8 @@
 # DisableEnd
 
 A simple quick-toggleable fabric mod to disable the end. To toggle the end run `/gamerule noend:disable_end true`.
-Versions 0.6 β and beyond use `/gamerule dimensiondisable:disable_end true`
+Versions 0.6 & 0.7 β and use `/gamerule dimensiondisable:disable_end true`
+Versions 0.8 β
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://choosealicense.com/licenses/mit/)
 [![ModLoader](https://img.shields.io/badge/Modloader%20-Fabric-%23dbd0b4?style=for-the-badge)](https://opensource.org/licenses/)
